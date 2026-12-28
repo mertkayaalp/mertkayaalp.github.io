@@ -8,10 +8,6 @@ author_profile: true
 
 ## PUBLICATION LIST  (last update: May 2026)
 
-### PRE-PRINTS
-
-1. Mert Kayaalp and Oleg Szehr, "Signal recovery from time and frequency samples", [arXiv:2603.16242](https://arxiv.org/abs/2603.16242)
-
 ### JOURNAL
 
 1. Mert Kayaalp and Ali H. Sayed, "Causal influences over social learning networks", *Journal of Machine Learning Research*, vol. 27, no. 56, pp. 1--54, 2026, [[JMLR](https://www.jmlr.org/papers/volume27/23-0910/23-0910.pdf)]
@@ -44,6 +40,10 @@ author_profile: true
 13. Mert Kayaalp, Virginia Bordignon, Stefan Vlaski, and Ali H. Sayed, "Hidden Markov modeling over graphs", *IEEE Data Science and Learning Workshop (DSLW)*, Singapore, May 2022, [[Extended version](https://arxiv.org/abs/2212.02565)] [[IEEE](https://ieeexplore.ieee.org/abstract/document/9820077)]
 14. Yunus Inan, Mert Kayaalp, Ali H. Sayed, and Emre Telatar, "A fundamental limit of distributed hypothesis testing under memoryless quantization", *IEEE ICC*, Seoul, South Korea, May 2022, [[Extended version](https://arxiv.org/abs/2206.12232)] [[IEEE](https://ieeexplore.ieee.org/abstract/document/9838646)]
 15. Mert Kayaalp, Stefan Vlaski, and Ali H. Sayed, "Distributed meta-learning with networked agents", *EUSIPCO*, Dublin, Ireland, August 2021, [[Extended version](https://ieeexplore.ieee.org/document/9669064)] [[IEEE](https://ieeexplore.ieee.org/document/9616256)]
+
+### PRE-PRINTS
+
+1. Mert Kayaalp and Oleg Szehr, "Signal recovery from time and frequency samples", [arXiv:2603.16242](https://arxiv.org/abs/2603.16242)
 
 ### THESIS
 
